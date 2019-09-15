@@ -1,0 +1,4 @@
+Welcome to the cart253-Fall2019 wiki! I'll keep a log of my progress as a developer here.
+
+## 2019-09-15
+I noticed during Exercise 1 that ECMA6 (2015+) added some syntatic sugar for classes. I had to re-learn (or de-learn) about prototypes and move on to the class and constructor functions. Not sure at this point if I will pick up Typescript. Noticed the usefulness of trigonometry in animation (learned how to use a sine wave function to oscillate an image -- using the p5.js reference). Will make an effort to learn more maths. And physics. Bought a new book on Javascript -- Reliable Javascript. Reading Eloquent Javascript too. Feeling more motivated to learn again. Looking forward to apply new techniques and concepts in a bigger project. I also noted that I forget to commit after making some changes. Gotta re-learn how to integrate git to my workflow...
