@@ -41,7 +41,7 @@ The young man, wondering where the snow comes from, stares at the sky outside th
 
 (His journey takes him into the exploration of the Song of Songs, and the Hosea/Micah passages where God restates his fidelity to an undeserving nation, which he calls his "bride". This idea of intense love is worth exploring further...)
 
-But what if, we put puzzles in the game? So with our intermission scenes, our character would attempt to create meaning through ... Or what if we saw him simply stare up at snow at work (he sells ice cream, ice cubes or something) during these scenes? The game would resist the player's attempt to intervene in the young man's life. Offering the illusion of control--to avoid seeing him make terrible decisions--but then respecting his free will. The character must blink.
+But what if, we put puzzles in the game? So with our intermission scenes, our character would attempt to create meaning through ... Or what if we saw him simply stare up at snow at work (he sells ice cream, ice cubes or something) during these scenes? The game would resist the player's attempt to intervene in the young man's life. Offering the illusion of control--to avoid seeing him make terrible decisions--but then respecting his free will. On a side note, for animations... the character must blink.
  
 ...The question now is: which data structure should allow me to do this the most efficiently?
 
