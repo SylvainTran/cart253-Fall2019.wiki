@@ -51,3 +51,11 @@ Haiku poetry during this phase?
 - Lists for keeping track of stuff.
 
 Let's also think of how to make the game interesting gameplay wise. If I make some kind of tile system, this could allow more organized movement.
+
+22-10-2019
+Okay, we've got some primitive tile map system in the game, along with some nice walls around the canvas.
+Running into some issues with the background drawing over the borders -- we'll see what we can do with this, and how the image background is going to play with this etc.
+
+Tomorrow I'll look into cutting the canvas into sections using the Tile map system. This way we'll know where to spawn settlement build points and crop + livestock checkpoints.
+
+The overall idea so far is to create a continuity to the biblical Genesis time period by showing how settlements evolved over time, and how certain tribes started perhaps warring with each other. The game would be a settlement management simulator kind of game, with some adventure c-rpg-like exploration features.
