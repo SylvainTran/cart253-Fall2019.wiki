@@ -59,3 +59,21 @@ Running into some issues with the background drawing over the borders -- we'll s
 Tomorrow I'll look into cutting the canvas into sections using the Tile map system. This way we'll know where to spawn settlement build points and crop + livestock checkpoints.
 
 The overall idea so far is to create a continuity to the biblical Genesis time period by showing how settlements evolved over time, and how certain tribes started perhaps warring with each other. The game would be a settlement management simulator kind of game, with some adventure c-rpg-like exploration features.
+
+Project 2 was handed in on 2019-11-07 around 12:00 (2019-11-08). However, I made a typo in the name of the conclusion scene in index.html and did not test before pushing, so the game did not load until I fixed it this morning (10:30 am) along with other careless things like removing unused variables in main.js.
+Somehow, the avatarPics load in the scenes without a reference to the actorFactory. I still changed it but I think there's something about inheritance in JS that I didn't quite grasp, as well as just what happens exactly at the lower level.
+I'll shelf this aside for now.
+
+## The main highlights of this project were:
+- Changing design / implementation focus routes midpoint through the project (around end of week 2 out of 3).
+The consequences of this were palpable. 
+- Using almost exclusively OOP to deal with scene management and everything else.
+Really neat, but slightly confusing.
+- Feeling uncertain about passing string literals as checks back-and-forth between p5.js native functions like mousePressed and keyPressed and their custom versions inside each different scene. 
+- The overwhelming use of switches / conditionals to deal with this.
+- The high probability of failure and errors with more complex scenarios.
+- The importance of good visuals and sound was not emphasized enough.
+- Overall liking the OOP thing.
+- The huge realization that basic interactivity mechanics are more than enough if meshed well with the concept and narrative, as well as good array use.
+# For Project 3:
+I plan to re-use code from P2 and its scene system to create a more extensive final project. The title planned for this one is "The Kindness Game", and I want to use extensive point-and-click around keyboard inputs to create a mechanically interesting game with its concept. Art style inspired from KIDS. A stretch feature would be to have a lot of animations in. Experimental UI design as well -- '90s file browser style.
