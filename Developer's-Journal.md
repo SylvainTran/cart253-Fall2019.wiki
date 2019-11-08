@@ -66,7 +66,7 @@ I'll shelf this aside for now.
 
 ## The main highlights of this project were:
 - Changing design / implementation focus routes midpoint through the project (around end of week 2 out of 3).
-The consequences of this were palpable. 
+The consequences of this were palpable. For example, I went from having the need of using a specific mechanic to being true to a concept in mind, and a general visual picture of the game. I found that having both inclinations in the prototyping phase is a good mindset.
 - Using almost exclusively OOP to deal with scene management and everything else.
 Really neat, but slightly confusing.
 - Feeling uncertain about passing string literals as checks back-and-forth between p5.js native functions like mousePressed and keyPressed and their custom versions inside each different scene. 
