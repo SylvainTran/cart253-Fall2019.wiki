@@ -77,3 +77,52 @@ Really neat, but slightly confusing.
 - The huge realization that basic interactivity mechanics are more than enough if meshed well with the concept and narrative, as well as good array use.
 # For Project 3:
 I plan to re-use code from P2 and its scene system to create a more extensive final project. The title planned for this one is "The Kindness Game", and I want to use extensive point-and-click around keyboard inputs to create a mechanically interesting game with its concept. Art style inspired from KIDS. A stretch feature would be to have a lot of animations in. Experimental UI design as well -- '90s file browser style.
+
+# Exercise 7: Design document for P3
+
+Melansuko: The Decades Day Album
+
+Genre: Slice of life. Supernatural/Surrealism/Kafkaesque
+Style: Flat 2D Images for cinematics (V-novel), 2D side-scroller + point-and-click adventure.
+Target Audience: 13+
+Controls: Mouse
+Thematic Setting: Strangely Beautiful Other World.
+Comparative Titles: Aggretsuko, Dropsy, Cibele, Houdini: Temple of the Serpent
+Tech stack: Adobe Illustrator, Something for animations
+
+Core Gameplay Overview
+MVP Game Moment: Seeing the stuff move, trying to escape from a looping demonic album.
+
+Player Experience:
+Reflect on daughter-mother/son-father relationships.
+Some eccentric humor.
+
+Core Mechanic:
+Point and click certain objects on the scene to trigger events and advance the story.
+
+Core game loop:
+Walk around, try to figure out what's going on, trigger dialogues, avoid enemies, solve puzzles
+
+Central Story Theme:
+Relationship strangeness/estrangements.
+
+Design Pillar: Making the player feel intrigued and uncomfortable in his role/avatar.
+
+Remarkability: It's a crazy story
+
+Anticipated Launch Date: End of session
+Viewport ratio? 1k by 1k.
+
+Assets needed:
+World tiles
+Character Sprites
+Enemy Sprites
+UI Sprites
+OST
+Color Palette: blue, orange, gold
+
+Planned classes:
+Singleton GameObject for handling global game logic
+Specific Singletons for handling each subsystems (object handlers)
+Decoupled subsystems using events and external data (JSON)
+Constraints and Y axis movement to create a platformer
